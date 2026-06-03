@@ -1,0 +1,18 @@
+# === CONFIGURACIÓN PARA ANGULAR (VS CODE) ===
+**/node_modules/
+**/.angular/
+**/dist/
+.editorconfig
+
+# === CONFIGURACIÓN PARA JAVA SPRING BOOT (INTELLIJ) ===
+**/target/
+**/.idea/
+**/*.iml
+**/.mvn/
+**/mvnw
+**/mvnw.cmd
+
+# === ARCHIVOS DEL SISTEMA O OPERATIVOS ===
+.DS_Store
+Thumbs.db
+.vscode/
